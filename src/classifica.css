@@ -1,0 +1,144 @@
+.classifica-page {
+    background-color: #F8FAFC;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.classifica-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.classifica-container h1 {
+    color: #1E293B;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.classifica-container p {
+    color: #64748B;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.classifica-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.classifica-caricamento {
+    margin-top: 60px;
+    font-size: 1.2rem;
+    color: #64748B;
+    font-weight: 500;
+}
+
+.classifica-card {
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.classifica-card-posizione {
+    font-size: 24px;
+    font-weight: bold;
+    color: #64748B;
+    width: 40px;
+    text-align: center;
+    margin-right: 15px;
+}
+
+.classifica-card-contenuto {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.classifica-card-image {
+    width: 70px;
+    height: 70px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+.classifica-card-dettagli {
+    text-align: left;
+}
+
+.classifica-card-dettagli h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #0F172A;
+    font-weight: bold;
+}
+
+.classifica-card-dettagli p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    color: #FF5A5F;
+    font-weight: bold;
+}
+
+.classifica-vuota {
+    background-color: #FFFFFF;
+    border: 2px dashed #CBD5E1;
+    border-radius: 12px;
+    padding: 20px;
+    color: #64748B;
+}
+
+.classifica-card-espanso {
+    margin-top: 10px;
+    text-align: left;
+}
+
+.classifica-card-espanso p {
+    font-weight: bold;
+    margin: 0 0 5px 0;
+    color: #1E293B;
+}
+
+.classifica-card-espanso ol {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.classifica-card-espanso li {
+    margin-bottom: 6px;
+    line-height: 1.4;
+    color: #475569;
+}
+
+.classifica-btn-espandi {
+    background-color: #1E293B;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 15px;
+    white-space: nowrap;
+}
+
+.classifica-btn-espandi:hover {
+    background-color: #0F172A;
+}
+
+@media (max-width: 600px) {
+    .classifica-btn-espandi {
+        margin-left: 0;
+        margin-top: 10px;
+        width: 100%;
+        text-align: center;
+    }
+}

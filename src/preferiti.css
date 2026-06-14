@@ -1,0 +1,33 @@
+.preferiti-page {
+    background-color: #F8FAFC;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.preferiti-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.preferiti-container h1 {
+    color: #1E293B;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.lista-ricette {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.nessun-preferito {
+    font-size: 16px;
+    color: #64748B;
+    margin-top: 50px;
+    font-style: italic;
+}

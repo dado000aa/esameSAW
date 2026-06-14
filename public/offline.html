@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sei Offline - Svuota Frigo</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f7f7f7;
+      color: #333;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      color: #E64A19;
+    }
+    p {
+      font-size: 1.1rem;
+      max-width: 400px;
+      line-height: 1.5;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #E64A19;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: background-color 0.2s;
+    }
+    button:hover {
+      background-color: #D84315;
+    }
+  </style>
+</head>
+<body>
+  <h1>Sei Offline 📶</h1>
+  <p>Sembra che tu non abbia una connessione a internet attiva. Controlla il Wi-Fi o la rete dati e riprova.</p>
+  <button onclick="window.location.reload()">Riprova</button>
+</body>
+</html>

@@ -1,0 +1,63 @@
+.container_login {
+  width: 300px;
+  background-color: #FFFFFF; 
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+.container_login input {
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #F8FAFC; 
+  border: 1px solid #E2E8F0; 
+  color: #1E293B;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+.container_login button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 20px;
+}
+
+.login {
+  background-color: #FF5A5F;
+  color: white;
+}
+
+.login:hover {
+  background-color: #E0484D;
+}
+
+.registrazione {
+  background-color: #F1F5F9;
+  color: #475569;
+}
+
+.registrazione:hover {
+  background-color: #E2E8F0;
+  color: #1E293B;
+}
+
+.google {
+  background-color: #FFFFFF;
+  color: #475569;
+  border: 1px solid #CBD5E1;
+}
+
+.google:hover {
+  background-color: #F8FAFC;
+  border-color: #94A3B8;
+  color: #0F172A;
+}

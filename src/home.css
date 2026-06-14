@@ -1,0 +1,488 @@
+.menu_laterale {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 250px;
+    height: 100vh;
+    background-color: #FFFFFF;
+    box-shadow: -10px 0 40px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    z-index: 20;
+    box-sizing: border-box;
+}
+
+.menu_laterale h2 {
+    color: #1E293B;
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #F1F5F9;
+    padding-bottom: 12px;
+}
+
+.menu_laterale button {
+    background: #F8FAFC;
+    color: #475569;
+    border: 1px solid #E2E8F0;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.menu_laterale button:hover {
+    background: #F1F5F9;
+    color: #0F172A;
+    border-color: #CBD5E1;
+}
+
+.menu_laterale button.chiudi-menu {
+    background: transparent;
+    border: none;
+    color: #94A3B8;
+    text-align: center;
+    justify-content: center;
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+.menu_laterale button.chiudi-menu:hover {
+    color: #FF5A5F;
+    background: #FFF1F2;
+}
+
+.home_container {
+    text-align: center;
+    padding-top: 60px;
+}
+
+.home_container h1 {
+    color: #1E293B;
+    font-size: 32px;
+}
+
+.home_container p {
+    color: #64748B;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.home_container input {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    color: #1E293B;
+    padding: 14px 20px;
+    border-radius: 30px;
+    font-size: 16px;
+    width: 300px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.home_container button {
+    padding: 14px 24px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    background-color: #FF5A5F;
+    color: white;
+    border: none;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.home_container button:hover {
+    background-color: #E0484D;
+}
+
+.frigo-titolo {
+    margin-left: 16px;
+    color: #1E293B;
+    font-size: 20px;
+    margin-top: 40px;
+}
+
+.frigo-lista {
+    padding: 16px;
+    border: 2px solid #E2E8F0;
+    margin: 10px 16px;
+    border-radius: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    background-color: #FFFFFF;
+}
+
+.ingrediente-chip {
+    background-color: #F1F5F9;
+    padding: 8px 16px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nome-ingrediente {
+    font-weight: bold;
+    font-size: 14px;
+    color: #334155;
+    text-transform: capitalize;
+}
+
+.bottone-rimuovi {
+    background-color: transparent;
+    border: none;
+    color: #94A3B8;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 0;
+}
+
+.bottone-rimuovi:hover {
+    color: #FF5A5F;
+}
+
+.bottone-cerca-container {
+    margin: 20px 16px 40px 16px;
+    text-align: center;
+}
+
+.bottone-cerca {
+    background-color: #1E293B;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 4px 15px rgba(30, 41, 59, 0.2);
+}
+
+.bottone-cerca:hover:not(:disabled) {
+    background-color: #0F172A;
+}
+
+.bottone-cerca:disabled {
+    background-color: #94A3B8;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.messaggio-errore {
+    color: #FF5A5F;
+    text-align: center;
+}
+
+.ricette-sezione {
+    margin: 20px 16px;
+    padding-bottom: 60px;
+}
+
+.ricette-sezione h2 {
+    color: #1E293B;
+    margin-bottom: 24px;
+    font-size: 22px;
+}
+
+.ricette-griglia {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.ricetta-card {
+    border: 1px solid #E2E8F0;
+    padding: 16px;
+    border-radius: 16px;
+    width: 280px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+}
+
+.ricetta-card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.ricetta-img-container {
+    width: 100%;
+    position: relative;
+
+}
+
+.ricetta-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.ricetta-titolo {
+    color: #0F172A;
+    font-size: 18px;
+    margin: 16px 0 8px 0;
+    line-height: 1.3;
+    font-weight: bold;
+}
+
+.bottone-like {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    /* Ombra per farlo staccare dall'immagine */
+}
+
+
+.ricetta-ingredienti {
+    flex-grow: 1;
+}
+
+.ingredienti-sottotitolo {
+    margin: 8px 0;
+    color: #64748B;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.lista-spesa {
+    margin: 0 0 16px 0;
+    padding-left: 20px;
+    color: #475569;
+    font-size: 14px;
+}
+
+.lista-spesa li {
+    margin-bottom: 4px;
+}
+
+.bottone-istruzioni {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #1E293B;
+    color: white;
+    margin-top: auto;
+}
+
+.bottone-istruzioni:hover {
+    background-color: #0F172A;
+}
+
+.istruzioni-container {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #E2E8F0;
+    font-size: 14px;
+    color: #334155;
+    text-align: left;
+}
+
+.lista-istruzioni {
+    padding-left: 16px;
+    margin: 0;
+}
+
+.lista-istruzioni li {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.nessuna-istruzione {
+    font-style: italic;
+    text-align: center;
+    color: #94A3B8;
+}
+
+.header_home button.bottone-avatar {
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: none;
+}
+
+.header_home button.bottone-avatar:hover {
+    background: transparent;
+}
+
+.profilo_img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #E2E8F0;
+    cursor: pointer;
+    transition: transform 0.2s;
+    display: block;
+}
+
+.profilo_img:hover {
+    transform: scale(1.05);
+}
+
+.profilo {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #E64A19;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #E2E8F0;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.profilo:hover {
+    transform: scale(1.05);
+    background-color: #D84315;
+}
+
+.commenti-sezione {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #E2E8F0;
+    text-align: left;
+}
+
+.commenti-sezione h4 {
+    color: #1E293B;
+    font-size: 15px;
+    margin: 0 0 12px 0;
+}
+
+.commenti-lista {
+    max-height: 180px;
+    overflow-y: auto;
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-right: 4px;
+}
+
+.commenti-lista::-webkit-scrollbar {
+    width: 4px;
+}
+
+.commenti-lista::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 4px;
+}
+
+.commento-item {
+    background-color: #F8FAFC;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #F1F5F9;
+}
+
+.commento-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.commento-avatar,
+.commento-avatar-placeholder {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    font-size: 10px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.commento-avatar {
+    object-fit: cover;
+}
+
+.commento-avatar-placeholder {
+    background-color: #FF5A5F;
+    color: white;
+}
+
+.commento-autore {
+    font-size: 11px;
+    font-weight: bold;
+    color: #475569;
+}
+
+.commento-testo {
+    font-size: 13px;
+    color: #334155;
+    margin: 0;
+}
+
+.nessun-commento,
+.commenti-login-alert {
+    font-size: 12px;
+    color: #94A3B8;
+    text-align: center;
+    font-style: italic;
+    margin: 8px 0;
+}
+
+.commenti-form {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.commenti-form input {
+    flex-grow: 1;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px !important;
+    padding: 8px 12px !important;
+    font-size: 13px !important;
+    width: auto !important;
+    box-shadow: none !important;
+}
+
+.commenti-form button {
+    background-color: #FF5A5F;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.commenti-form button:hover {
+    background-color: #E0484D;
+}
